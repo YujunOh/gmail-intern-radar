@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal/sensitive
+credentials.json
+token.json
+_labels.txt
+.obsidian/
+
+# Personal context folders
+25-2 어학장학금/
+3월 취업컨설팅/
+
+# Personal email samples and results (may contain individual mail content)
+gmail_notice_paste_sample.txt
+gmail_notice_score_sample_result.csv
+gmail_notice_score_sample_result.md
+reports/
